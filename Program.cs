@@ -1,4 +1,4 @@
-namespace WinFormsApp1
+namespace Pomodoro
 {
     internal static class Program
     {

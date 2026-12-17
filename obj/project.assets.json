@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\user\\Desktop\\WinFormsApp1\\WinFormsApp1.csproj",
-      "projectName": "WinFormsApp1",
-      "projectPath": "C:\\Users\\user\\Desktop\\WinFormsApp1\\WinFormsApp1.csproj",
+      "projectUniqueName": "C:\\Users\\user\\Source\\Repos\\Pomodoro\\Pomodoro.csproj",
+      "projectName": "Pomodoro",
+      "projectPath": "C:\\Users\\user\\Source\\Repos\\Pomodoro\\Pomodoro.csproj",
       "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\user\\Desktop\\WinFormsApp1\\obj\\",
+      "outputPath": "C:\\Users\\user\\Source\\Repos\\Pomodoro\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\user\\AppData\\Roaming\\NuGet\\NuGet.Config",
